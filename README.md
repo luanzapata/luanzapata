@@ -20,6 +20,7 @@ I believe in continuous learning, clean code and building a strong foundation in
 
 * ☕ Java
 * 🐍 Python
+* 🟦 TypeScript
 * 💻 C
 
 ### Technologies & Concepts
@@ -43,6 +44,22 @@ I believe in continuous learning, clean code and building a strong foundation in
 ---
 
 ## 📚 Featured Projects
+
+### 🔒 lockin
+
+A personal fitness and diet tracker written in TypeScript. It calculates daily calorie expenditure, shows the deficit or surplus against a goal, projects the arrival date, and builds meal and workout plans with rule-based logic (no AI in the calculations). It runs locally on Node.js with an embedded SQLite database and has a test suite that includes property-based tests (fast-check).
+
+**Technologies:**
+
+* TypeScript
+* Node.js (node:sqlite, node:http)
+* SQLite
+* Vitest & fast-check
+* HTML, CSS and vanilla JS
+
+🔗 [lockin](https://github.com/luanzapata/lockin)
+
+---
 
 ### 🔥📉🛒 Radar Tech Ofertas
 
